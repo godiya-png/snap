@@ -1,0 +1,305 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Epilogue',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#111;
+    width: 100%;
+}
+
+header{
+    width:100%;
+    padding:25px 80px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:40px;
+    margin-left:40px;
+    flex:1;
+}
+
+.nav-links li{
+    position:relative;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#666;
+}
+
+.buttons{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.buttons a{
+    text-decoration:none;
+    color:#555;
+}
+
+.buttons button{
+    padding:10px 22px;
+    border-radius:12px;
+    background:transparent;
+    border:1px solid #000;
+    cursor:pointer;
+}
+
+.hero{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 80px;
+}
+
+.left{
+    width:45%;
+}
+
+.left h1{
+    font-size:70px;
+    font-weight:700;
+    line-height:1;
+}
+
+.left p{
+    margin:35px 0;
+    line-height:1.8;
+    color:#777;
+}
+
+.learn-btn{
+    background:#111;
+    color:white;
+    border:none;
+    padding:16px 35px;
+    border-radius:12px;
+    cursor:pointer;
+    margin-bottom:70px;
+}
+
+.brands{
+    display:flex;
+    gap:35px;
+    color:#999;
+    font-weight:700;
+}
+
+.right{
+    width:470px;
+    height:600px;
+    position:relative;
+}
+
+.blue-arc{
+    position:absolute;
+    width:220px;
+    height:110px;
+    border-radius:220px 220px 0 0;
+    background:#5558ff;
+    top:30px;
+    right:30px;
+}
+
+.yellow-block{
+    width:230px;
+    height:250px;
+    background:#f5c400;
+    border-radius:120px 120px 0 0;
+    position:absolute;
+    top:120px;
+    right:40px;
+}
+
+.image-placeholder{
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:150px;
+    height:190px;
+    background:#ddd;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#666;
+    font-weight:bold;
+}
+
+.circle-outline{
+    width:85px;
+    height:85px;
+    border:3px solid #222;
+    border-radius:50%;
+    position:absolute;
+}
+
+.top{
+    left:120px;
+    top:10px;
+}
+
+.black-circle{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#111;
+    position:absolute;
+    left:110px;
+    top:120px;
+}
+
+.black-circle::after{
+    content:'';
+    position:absolute;
+    width:35px;
+    height:35px;
+    border:2px solid white;
+    border-radius:50%;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.cyan-box{
+    width:90px;
+    height:90px;
+    background:#63d5ff;
+    position:absolute;
+    left:110px;
+    bottom:120px;
+}
+
+.yellow-small{
+    width:45px;
+    height:45px;
+    background:#f5c400;
+    position:absolute;
+    left:65px;
+    bottom:165px;
+}
+
+.purple-triangle{
+    width:0;
+    height:0;
+    border-top:65px solid transparent;
+    border-right:65px solid transparent;
+    border-left:65px solid #8b3dff;
+    border-bottom:65px solid #8b3dff;
+    position:absolute;
+    left:50px;
+    bottom:0;
+}
+
+.blue-square{
+    width:40px;
+    height:40px;
+    background:#5558ff;
+    position:absolute;
+    left:170px;
+    bottom:20px;
+}
+
+.slider{
+    position:absolute;
+    right:10px;
+    bottom:0;
+    width:200px;
+    height:85px;
+    border:3px solid #222;
+    border-radius:50px;
+}
+
+.slider-circle{
+    width:70px;
+    height:70px;
+    background:#111;
+    border-radius:50%;
+    position:absolute;
+    right:8px;
+    top:4px;
+}
+
+.menu{
+    display:none;
+    position:absolute;
+    top:35px;
+    left:0;
+    list-style:none;
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    width:180px;
+}
+
+.menu li{
+    padding:10px;
+}
+
+.menu a{
+    color:#444;
+}
+
+.dropdown:hover .menu{
+    display:block;
+}
+
+@media screen and (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .left h1 {
+        font-size: 55px;
+    }
+
+    .right {
+        margin-top: 60px;
+        transform: scale(0.8);
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0;
+    }
+
+}
+
+@media screen and (max-width: 750px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+}
